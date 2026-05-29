@@ -1,0 +1,2 @@
+ALTER TABLE public.yintflix_profiles DROP CONSTRAINT yintflix_profiles_source_platform_check;
+ALTER TABLE public.yintflix_profiles ADD CONSTRAINT yintflix_profiles_source_platform_check CHECK (source_platform IN ('whatsapp','instagram','facebook','email') OR source_platform IS NULL);

@@ -1,0 +1,2 @@
+DROP POLICY IF EXISTS "verified buyers insert reviews" ON public.product_reviews;
+CREATE POLICY "authenticated users insert reviews" ON public.product_reviews FOR INSERT TO authenticated WITH CHECK (user_id = auth.uid());

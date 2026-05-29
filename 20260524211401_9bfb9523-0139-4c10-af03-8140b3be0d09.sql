@@ -1,0 +1,2 @@
+ALTER TABLE public.customer_sub_accounts DROP CONSTRAINT customer_sub_accounts_status_check;
+ALTER TABLE public.customer_sub_accounts ADD CONSTRAINT customer_sub_accounts_status_check CHECK (status = ANY (ARRAY['pending'::text,'account_submitted'::text,'in_activation'::text,'activated'::text,'failed'::text,'refunded'::text]));

@@ -1,0 +1,1 @@
+ALTER TABLE public.yintflix_profiles ADD COLUMN IF NOT EXISTS customer_email TEXT;
